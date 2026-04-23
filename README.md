@@ -1,1 +1,5 @@
-# rpg-fastapi
+# rpg-fast
+# inicia servidor con python -m uvicorn main:app --reload
+# Una vez que el servidor esté corriendo, puede acceder a ella en:
+# http://127.0.0.1:8000/docs
+# El presente proyecto cumple íntegramente con los requisitos solicitados en la guía. Para la Gestión de Personajes (6.1), se implementó un sistema completo que permite crear, listar, consultar, actualizar y eliminar personajes, incluyendo los atributos básicos (Nombre, Color de piel, Raza) y las cuatro estadísticas requeridas (Fuerza, Agilidad, Magia y Conocimiento). Asimismo, se desarrolló el Sistema de Batallas (6.2) mediante un endpoint específico que recibe dos IDs y ejecuta una lógica de combate personalizada, donde cada estadística influye directamente en el desempeño (Fuerza en daño, Agilidad en evasión, Magia en ataques y Conocimiento en estrategia), retornando un resultado detallado con puntajes, ganador y un resumen del encuentro. Como valor agregado, se incorporó persistencia de datos mediante archivos JSON y una interfaz interactiva en /docs para facilitar las pruebas.
