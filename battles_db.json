@@ -1,0 +1,22 @@
+[
+    {
+        "id_batalla": "a7968239-d637-4282-93a8-dbf2864e0dac",
+        "fecha": "2026-04-23 11:43:55",
+        "ganador": "Lysandra",
+        "puntajes": {
+            "Grom": 223.5,
+            "Lysandra": 289.0
+        },
+        "resumen": "Lysandra superó a su rival en el campo de batalla."
+    },
+    {
+        "id_batalla": "74185f68-7a79-4d6b-8086-45eaa1e05236",
+        "fecha": "2026-04-23 11:50:33",
+        "ganador": "Thoran",
+        "puntajes": {
+            "Grom": 221.5,
+            "Thoran": 249.5
+        },
+        "resumen": "Thoran superó a su rival en el campo de batalla."
+    }
+]

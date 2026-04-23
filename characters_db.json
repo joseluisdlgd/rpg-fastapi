@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Thoran",
+        "skin_color": "Bronceado",
+        "race": "Humano",
+        "strength": 85,
+        "agility": 60,
+        "magic": 10,
+        "knowledge": 45,
+        "id": "175c6eaf-8423-437a-88aa-e055809f6ea5"
+    },
+    {
+        "name": "Grom",
+        "skin_color": "Verde",
+        "race": "Orco",
+        "strength": 95,
+        "agility": 40,
+        "magic": 10,
+        "knowledge": 25,
+        "id": "b92a2634-906b-45e6-8843-b6dd689ba57e"
+    },
+    {
+        "name": "Lysandra",
+        "skin_color": "Pálido",
+        "race": "Elfo",
+        "strength": 20,
+        "agility": 55,
+        "magic": 90,
+        "knowledge": 95,
+        "id": "ef68ccf9-9c5a-4e92-a077-cfcb2152ed72"
+    }
+]
